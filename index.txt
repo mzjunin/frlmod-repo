@@ -8,3 +8,9 @@ info|Lada Priora|photos/priora.jpg|Lada Priora branco, rebaixado
 map|Car Parking Map|level18|https://github.com/mzjunin/frlmod-repo/releases/download/mapas/level18.enc
 map|Car Parking Map|sharedassets18.assets.split0|https://github.com/mzjunin/frlmod-repo/releases/download/mapas/sharedassets18.assets.split0.enc
 info|Car Parking Map|photos/mapa.jpg|Mapa de cidade (substitui o Kansai)
+theme|Neon|neon.frltheme|themes/neon.frltheme
+info|Neon|-|Rosa e verde neon
+theme|Floresta|floresta.frltheme|themes/floresta.frltheme
+info|Floresta|-|Tons de verde
+theme|Gelo|gelo.frltheme|themes/gelo.frltheme
+info|Gelo|-|Azul claro

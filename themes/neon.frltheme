@@ -1,0 +1,7 @@
+name=Neon
+accent=255 0 170
+on=0 255 200
+tile=28 16 40
+bg=10 4 18
+round=1.40
+style=0
