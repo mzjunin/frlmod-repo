@@ -1,0 +1,7 @@
+# tipo|nome|arquivo|caminho   /   info|nome|foto|descricao
+car|vegge|8be443a9b5b4c41b5b4f7ce0c456318b|cars/vegge/8be443a9b5b4c41b5b4f7ce0c456318b
+car|vegge|b2e0c904c04cf42ea983c47f9ec136e1|cars/vegge/b2e0c904c04cf42ea983c47f9ec136e1
+car|vegge|b57b49f178f954ac28626ae412f7338e|cars/vegge/b57b49f178f954ac28626ae412f7338e
+car|vegge|bad1e42892d7444409785cb4bfaa30b4|cars/vegge/bad1e42892d7444409785cb4bfaa30b4
+car|vegge|cf058aa54ac2948eb8cd51603c78f7a5|cars/vegge/cf058aa54ac2948eb8cd51603c78f7a5
+info|vegge|photos/c5.jpg|Corvette C5 Infinity (Unity 2022.3.62f3)
