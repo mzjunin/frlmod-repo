@@ -14,3 +14,6 @@ theme|Floresta|floresta.frltheme|themes/floresta.frltheme
 info|Floresta|-|Tons de verde
 theme|Gelo|gelo.frltheme|themes/gelo.frltheme
 info|Gelo|-|Azul claro
+map|Clocktower|level18|maps/clocktower/level18.enc
+map|Clocktower|sharedassets18.assets.split0|maps/clocktower/sharedassets18.assets.split0.enc
+info|Clocktower|-|Cidade com torre do relogio, casas com colisao
